@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Sajikan file/folder yang memang ada (CSS, JavaScript, gambar, dsb.).
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Semua URL aplikasi diteruskan ke front controller.
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>

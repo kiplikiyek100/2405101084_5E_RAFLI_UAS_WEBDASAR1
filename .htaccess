@@ -1,0 +1,13 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Saat document root Apache mengarah ke root proyek, aset fisik tetap
+    # disajikan dari folder public.
+    RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+
+    # Semua URL aplikasi diteruskan ke front controller di public.
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^ public/index.php [QSA,L]
+</IfModule>
