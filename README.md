@@ -2,12 +2,12 @@
 
 ## Identitas Mahasiswa
 
-- **Nama:** [Nama Lengkap]
-- **NIM:** [NIM]
-- **Kelas:** [Kelas]
-- **Program Studi:** [Program Studi]
+- **Nama:** Rafli Akbar Bahtiyar
+- **NIM:** 2405101084
+- **Kelas:** 5E
+- **Program Studi:** TEKNIK INFORMATIKA
 - **Mata Kuliah:** Pemrograman Web Dasar
-- **Tahun Akademik:** [Tahun Akademik]
+- **Tahun Akademik:** 2025/2026
 
 > Ganti seluruh teks dalam tanda kurung siku (`[ ... ]`) dengan identitas mahasiswa sebelum repository dikumpulkan.
 
@@ -155,7 +155,7 @@ Setelah menjalankan seed MySQL, akun admin demo adalah:
 | Keterangan | Nilai |
 |---|---|
 | Email | `admin@dhone.test` |
-| Password | `password` |
+| Password | `admin123` |
 | Peran | Admin |
 
 > Akun ini hanya untuk kebutuhan demo/pengujian lokal. Ganti kredensial tersebut apabila aplikasi digunakan di luar lingkungan lokal.
